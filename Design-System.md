@@ -87,7 +87,7 @@ Example:
 3 units: 24px
 ```
 
-## Icon System
+### Icon System
 
 [Feather Icons](https://feathericons.com/) are a good option. Also Svelte have a [library](https://www.npmjs.com/package/svelte-feather-icons) where we can get them easily.
 
