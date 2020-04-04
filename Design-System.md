@@ -98,6 +98,14 @@ You can watch an example of the icons [here](https://feathericons.com/)
 
 ### Animations
 
-[Animate.css](https://daneden.github.io/animate.css/) is a good option of reference we could use. 
+[Animate.css](https://daneden.github.io/animate.css/) is a good option of reference we could use.
+
+### Breakpoints
+
+- xs: `0px`
+- sm: `600px`
+- md: `960px`
+- lg: `1280px`
+- xl: `1920px`
 
 ## Components
