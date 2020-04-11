@@ -20,21 +20,21 @@
 - Titles
 
     - H1
-        - Size: `6rem`
+        - Size: `3rem`
         - Letter Spacing: `-0.00833em`
-        - Line height: `1.167px`
+        - Line height: `1.167`
         - Weight: 300
 
     - H2
-        - Size: `3.75rem`
+        - Size: `2.5rem`
         - Letter Spacing: `-0.00833em`
-        - Line height: `1.2px`
+        - Line height: `1.2`
         - Weight: 300
 
     - H3
-        - Size: `3rem`
+        - Size: `2rem`
         - Letter Spacing: `0em`
-        - Line height: `1.167px`
+        - Line height: `1.167`
         - Weight: 400
 
 - Buttons
