@@ -40,7 +40,7 @@
 - Buttons
     - Weight: Medium (500)
     - Size: `0.875rem`
-    - Line height: `1.75px`
+    - Line height: `1.75`
     - Letter Spacing: `0.02857em`
     - Text Transform: Uppercase
 
